@@ -1,0 +1,16 @@
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: #100c09; min-height: 100%; }
+body {
+  font-family: "Segoe UI", system-ui, -apple-system, Arial, sans-serif;
+  display: flex; align-items: center; justify-content: center; min-height: 100vh;
+  background:
+    radial-gradient(900px 500px at 20% -10%, rgba(255, 122, 26, .16), transparent 60%),
+    radial-gradient(800px 500px at 90% 110%, rgba(20, 184, 166, .10), transparent 60%),
+    #100c09;
+}
+#stage { width: min(1280px, 100vw); }
+canvas {
+  display: block; width: 100%; height: auto; aspect-ratio: 1280 / 800;
+  border-radius: 10px; box-shadow: 0 24px 70px rgba(0,0,0,.65), 0 0 0 1px rgba(255,180,84,.18);
+  cursor: pointer; user-select: none; -webkit-user-select: none; touch-action: manipulation;
+}
